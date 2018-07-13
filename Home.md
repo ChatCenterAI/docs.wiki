@@ -1,3 +1,6 @@
+[日本語](Home.ja)
+
+
 # Welcome to ChatCenter Ai Docs
 
 ChatCenter Ai is the hybrid businss-custom communication platform that human and robot work together.
@@ -10,5 +13,7 @@ ChatCenter Ai is the hybrid businss-custom communication platform that human and
 * [Automation Rules](automation_rules.en)
 	* [How Automation Rules work](how_automation_rules_work.en)
 	* [Events, Conditions and Actions (ECAs)](ecas.en)
-* [Widgets](widgetss.en)
+	* [Run ECA Server on your environment](run_eca_server.en)
+* [Widgets](widgets.en)
+	* [Available Weidgets](available_widget.en)
 	* [Custom Widget](custom_widget.en)
