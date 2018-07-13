@@ -1,9 +1,9 @@
-[日本語](Home.ja)
+[日本語](Home.ja)	|	**English**
 
 
 # Welcome to ChatCenter Ai Docs
 
-ChatCenter Ai is the hybrid businss-custom communication platform that human and robot work together.
+ChatCenter Ai is the hybrid businss-customer communication platform that human and robot work together.
 
 ## Table of Contents
 
