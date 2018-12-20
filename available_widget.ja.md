@@ -3,17 +3,37 @@
 
 # ChatCenter Aiドキュメント
 
-ChatCenter Aiは、人と機械が協働することでビジネスとそのお客様のコミュニケーションを効率化および自動化するためのプラットフォームです。
+ChatCenter Aiでは、以下のウィジェットが用意されており、利用可能となっています。オペレーターとお客様に対して、以下のそれぞれのウィジェットが利用可能にするかの設定が可能です。
 
-## 目次
+* テキストをタイプする
+* PDFファイルを送る
+* ビデオ電話をする
+* 電話する
+* 音声を送る
+* テンプレートを送る
+* 質問を送る
+* 候補日を送る
+* 現在地を送る
 
-* [Getting Started](getting_started.ja)
-* [Templates](templates.ja)
-	* [Message Data Structure](custom_widget.ja)
-* [Automation Rules](automation_rules.ja)
-	* [How Automation Rules work](how_automation_rules_work.ja)
-	* [Events, Conditions and Actions (ECAs)](ecas.ja)
-	* [Run ECA Server on your environment](run_eca_server.ja)
-* [Widgets](widgets.ja)
-	* [Available Weidgets](available_widget.ja)
-	* [Custom Widget](custom_widget.ja)
+### テキストをタイプする
+チャットサービスの基本機能であるテキストをタイプして送信するウィジェットで、オペレーターとお客様ともにデフォルトでONになっています。
+
+### PDFファイルを送る
+ローカル環境にあるPDFファイルを送信することが可能です。
+
+### ビデオ電話をする
+オペレーターとお客様の間でビデオ通話を行うことが可能です。
+
+### 電話する
+オペレーターとお客様の間で電話することが可能です。
+
+### 音声を送る
+ローカル環境にある音声ファイルを送信することが可能です。
+
+### テンプレートを送る
+すでに作成し保存しているテンプレートを送ることが可能です。
+
+### 質問を送る
+
+### 候補日を送る
+### 現在地を送る
