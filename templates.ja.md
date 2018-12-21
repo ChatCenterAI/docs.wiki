@@ -47,11 +47,14 @@ ChatCenter Aiでは、使用頻度の高いメッセージをテンプレート�
 * テンプレートの選択
 	* メッセージ入力の横に配備されているテンプレートを選択するためのアイコンをクリック（タップ）することによって、すでに作成したテンプレートを選択し、送信することが可能です。
 
-|![テンプレートから選ぶアイコン](images/tenplates_select_icon.png)|:-:|
+|![テンプレートから選ぶアイコン](images/tenplates_select_icon.png)
+|:-:|
 
-![テンプレート選択画面](images/templates_select_a_template.png)
+|![テンプレート選択画面](images/templates_select_a_template.png)
+|:-:|
 
 * テンプレートのサジェスチョン
 	* メッセージエリアに入力した言葉に反応し、その言葉で検索されたテンプレートがサジェストされます。サジェストされたテンプレートを選択することによって、簡単にテンプレートを送信することが可能です。
 
-![テンプレートのサジェスチョン](images/templates_suggestion.png)
+|![テンプレートのサジェスチョン](images/templates_suggestion.png)
+|:-:|
