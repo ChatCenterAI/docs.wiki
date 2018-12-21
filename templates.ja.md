@@ -3,17 +3,55 @@
 
 # ChatCenter Aiドキュメント
 
-ChatCenter Aiは、人と機械が協働することでビジネスとそのお客様のコミュニケーションを効率化および自動化するためのプラットフォームです。
+ChatCenter Aiでは、使用頻度の高いメッセージをテンプレートとして保存することができ、テンプレート一覧から選択し、簡単に定型メッセージを送信することが可能です。
 
-## 目次
+### メッセージのデータ構造
+1つのテンプレートに使用可能なメッセージのデータ構造は以下の通りです。これらの組み合わせで1つのテンプレートを作成します。
 
-* [Getting Started](getting_started.ja)
-* [Templates](templates.ja)
-	* [Message Data Structure](custom_widget.ja)
-* [Automation Rules](automation_rules.ja)
-	* [How Automation Rules work](how_automation_rules_work.ja)
-	* [Events, Conditions and Actions (ECAs)](ecas.ja)
-	* [Run ECA Server on your environment](run_eca_server.ja)
-* [Widgets](widgets.ja)
-	* [Available Weidgets](available_widget.ja)
-	* [Custom Widget](custom_widget.ja)
+* テキスト
+* 添付
+	* なし
+	* 日付と時間
+	* 日付（カレンダーから選択）
+	* 画像（ファイルアップロード）
+	* 位置情報（Googleマップから指定）
+	* Webサイトのプレビュー（URLを指定）
+	* ファイルのプレビュー（PDFファイルを指定）
+	* サイン（ブラウザ上での手書きのサイン）
+	* ビデオ（YouTubeもしくはVimeoのURLを指定）
+* 回答の選択肢
+	* なし
+	* はい／いいえ
+	* 複数選択肢（ラジオボタン）
+	* 複数選択肢（チェックボックス）
+	* 複数選択肢（ラジオボタン）
+	* 均等目盛
+	* 星（3〜5段階）
+	* 確認（👍、OK、I got itから選択）
+* タイトル
+* 利用範囲
+	* オペレーター
+	* お客様
+* タグ（コンマ区切りで複数指定可能）
+* 変数へ接続
+	* テンプレートに対しての回答を変数に保存することが可能
+	* 既存の変数
+		* SENDER.NAME
+		* SENDER.EMAIL
+		* SENDER.PHONENUMBER
+		* CUSTOMER.EMAIL
+	* 変数の新規作成
+		* 変数を自由に作成可能
+
+### テンプレートの利用
+* テンプレートの選択
+	* メッセージ入力の横に配備されているテンプレートを選択するためのアイコンをクリック（タップ）することによって、すでに作成したテンプレートを選択し、送信することが可能です。
+
+|![テンプレートから選ぶアイコン](images/tenplates_select_icon.png)|:-:|
+
+![テンプレート選択画面](images/templates_select_a_template.png)
+
+* テンプレートのサジェスチョン
+	* メッセージエリアに入力した言葉に反応し、その言葉で検索されたテンプレートがサジェストされます。サジェストされたテンプレートを選択することによって、簡単にテンプレートを送信することが可能です。
+
+![テンプレートのサジェスチョン](images/templates_suggestion.png)
