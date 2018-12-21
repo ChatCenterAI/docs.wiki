@@ -7,7 +7,8 @@ ChatCenter Aiは、最先端のWebテクノロジーを採用することによ�
 
 SaaS版のChatcenter AiはAmazon AWS上に構築しており、以下の図に示すようなシステム構成になっています。
 
-![システム構成図](images/system_architecture_aws.png)
+|![システム構成図](images/system_architecture_aws.png)
+|:-:|
 
 ## システムの特徴
 SaaS版のChatcenter Aiには、以下の3つの技術的特徴があります。

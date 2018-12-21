@@ -1,19 +1,16 @@
-**日本語**	|	[English](Home)
+**日本語**	|	[English](custom_widget.en)
 
 
-# ChatCenter Aiドキュメント
+# カスタムウィジェット
 
-ChatCenter Aiは、人と機械が協働することでビジネスとそのお客様のコミュニケーションを効率化および自動化するためのプラットフォームです。
+Chatcenter Aiは、標準に用意されているウィジェットに加え、外部のAPIと連携したカスタムウィジェットを追加することが可能です。カスタムウィジェットを追加することによって、チャットインターフェース上で様々なアプリケーションを構築することが可能です。
 
-## 目次
+カスタムウィジェットの例として以下のようなものが考えられます。
 
-* [Getting Started](getting_started.ja)
-* [Templates](templates.ja)
-	* [Message Data Structure](custom_widget.ja)
-* [Automation Rules](automation_rules.ja)
-	* [How Automation Rules work](how_automation_rules_work.ja)
-	* [Events, Conditions and Actions (ECAs)](ecas.ja)
-	* [Run ECA Server on your environment](run_eca_server.ja)
-* [Widgets](widgets.ja)
-	* [Available Weidgets](available_widget.ja)
-	* [Custom Widget](custom_widget.ja)
+* ウェブサイトを検索し、その情報を送る
+* トレーニングメニューを検索・記録する
+* レストランを検索・提案する
+* 店舗情報を検索・共有する
+* ギフトを贈る
+* ポイントを取得する
+
