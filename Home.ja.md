@@ -10,7 +10,6 @@ ChatCenter Aiは、人と機械が協働することでビジネスとそのお�
 * [はじめに](getting_started.ja)
 * [システム構成](system_architecture.ja)
 * [テンプレート](templates.ja)
-	* [メッセージデータ構造](custom_widget.ja)
 * [オートメーションルール](automation_rules.ja)
 	* [どのようにオートメーションルールが動作するのか](how_automation_rules_work.ja)
 	* [イベント、コンディション、アクション (ECA)](ecas.ja)
