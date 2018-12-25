@@ -1,19 +1,26 @@
 **日本語**	|	[English](Home)
 
 
-# ChatCenter Aiドキュメント
+# どのようにオートメーションルールが動作するのか
 
-ChatCenter Aiは、人と機械が協働することでビジネスとそのお客様のコミュニケーションを効率化および自動化するためのプラットフォームです。
+Chatcenter Aiでは、ECA Serverによって、チャットの自動化（チャットボット化）などを含む様々な拡張機能の可能性を提供します。ECA Serverは、データベースの研究分野において従来より研究されてきたアクティブデータベースの中で作用されているECAルールを参考にしています。ECAルールの基本的な考え方は以下のとおりです。
 
-## 目次
+1. あるイベント（Event：E）が発生した時
+2. もし、ある条件（Condition：C）の範囲であれば
+3. あるアクション（Action：A）を行う
 
-* [Getting Started](getting_started.ja)
-* [Templates](templates.ja)
-	* [Message Data Structure](custom_widget.ja)
-* [Automation Rules](automation_rules.ja)
-	* [How Automation Rules work](how_automation_rules_work.ja)
-	* [Events, Conditions and Actions (ECAs)](ecas.ja)
-	* [Run ECA Server on your environment](run_eca_server.ja)
-* [Widgets](widgets.ja)
-	* [Available Weidgets](available_widget.ja)
-	* [Custom Widget](custom_widget.ja)
+|![システム構成図](images/system_architecture_aws.png)
+|:-:|
+
+上図に示すように、ChatCenter Aiの基本構成は、Clientからチャットメッセージが送信され、それをAPI Serverが受け取り、それをDatabaseに保存すると同時に、Socket Serverへ渡し、チャット相手のClientへ送信します。これらのデータの流れの中で、あらかじめ設定したオートメーションルールによって、自動でメッセージを送信することが可能となります。オートメーションルールは、以下のように、ECAを設定することによって柔軟にすることが可能です。
+
+|  項目  |   説明   |  例  |
+|:---|:---|:---|
+|  Event（イベント）   |  自動化ルールが発動されるタイミングを指定することができます。   |  "オペレータにメッセージが届いた際に"  |
+|  Condition（付帯状況）   |   Eventが発生した際に、Actionを発動させる条件を指定することができます。  |  "18:00～翌7:00の間にメッセージが届いたら"  |
+|  Action（命令）   |   特定のCondtionでEventが発生した際に実行する命令を指定ことができます。  |  "「時間外です」というメッセージをテンプレートから送信する" |
+
+
+
+ECAルールを応用し、様々なチャットのやり取りにおいて、多種多様なプログラムの実行を可能にするECA Serverを実現しています。
+
