@@ -1,19 +1,14 @@
 **日本語**	|	[English](Home)
 
 
-# ChatCenter Aiドキュメント
+# イベント、コンディション、アクション (ECA)
 
-ChatCenter Aiは、人と機械が協働することでビジネスとそのお客様のコミュニケーションを効率化および自動化するためのプラットフォームです。
+ChatCenter Aiは、イベント（Ecent：E）、コンディション（Condition：C）、アクション（Action：A）の組み合わせによってオートメーションルールを記述し、チャットの自動化を実現していきます。
 
-## 目次
 
-* [Getting Started](getting_started.ja)
-* [Templates](templates.ja)
-	* [Message Data Structure](custom_widget.ja)
-* [Automation Rules](automation_rules.ja)
-	* [How Automation Rules work](how_automation_rules_work.ja)
-	* [Events, Conditions and Actions (ECAs)](ecas.ja)
-	* [Run ECA Server on your environment](run_eca_server.ja)
-* [Widgets](widgets.ja)
-	* [Available Weidgets](available_widget.ja)
-	* [Custom Widget](custom_widget.ja)
+|  項目  |   説明   |  例  |
+|:---|:---|:---|
+|  Event（イベント）   |  自動化ルールが発動されるタイミングを指定することができます。   |  "オペレータにメッセージが届いた際に"  |
+|  Condition（付帯状況）   |   Eventが発生した際に、Actionを発動させる条件を指定することができます。  |  "18:00～翌7:00の間にメッセージが届いたら"  |
+|  Action（命令）   |   特定のCondtionでEventが発生した際に実行する命令を指定ことができます。  |  "「時間外です」というメッセージをテンプレートから送信する" |
+
