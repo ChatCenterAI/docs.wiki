@@ -17,6 +17,7 @@ ChatCenter Aiは、人と機械が協働することでビジネスとそのお�
 * [ウィジェット](widgets.ja)
 	* [利用可能なウィジェット](available_widget.ja)
 	* [カスタムウィジェット](custom_widget.ja)
+* [サジェスチョン](suggestions.ja)
 * その他（TBD）
 	* GraphQL
 	* Docker
