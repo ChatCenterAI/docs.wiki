@@ -12,6 +12,27 @@ ChatCenter Aiは、イベント（Ecent：E）、コンディション（Conditi
 |  Condition（付帯状況）   |   Eventが発生した際に、Actionを発動させる条件を指定することができます。  |  "18:00～翌7:00の間にメッセージが届いたら"  |
 |  Action（命令）   |   特定のCondtionでEventが発生した際に実行する命令を指定ことができます。  |  "「時間外です」というメッセージをテンプレートから送信する" |
 
+ChatCenter Aiのオートメーションルールでは、以下の関数や演算子を用いて、オートメーションルールを柔軟に構成することができます。以下の句を用いて、自動化ルールの基本的な条件式を指定できます。
+
+|  項目  |   概要   |
+|:---|:---|
+|  ON   |  Eventを指定します。   |
+|  IF   |   Conditionを指定します。   |
+|  DO   |   Actionを指定します。   |
+
+条件式は、以下の句を用いて制御できます。
+
+|  項目  |   概要   |   利用可能箇所   |
+|:---|:---|:---|
+|  AND   |   複数のEvent、Condition、Actionを一つの条件式内に指定する際に使用します。すべてを同時に評価します。   |  ON, IF, DO   |
+|  OR   |   複数のEvent、Condition、Actionを一つの条件式内に指定する際に使用します。2つのEventもしくはConditionのうち、どちらか一方が真の場合にActionを実行します。  |  ON, IF   |
+|  XOR   |   複数のEvent、Condition、Actionを一つの条件式内に指定する際に使用します。2つのEventもしくはConditionどちらも偽の場合にActionを実行します。    |  ON, IF   |
+|  THEN   |   複数のEvent、Condition、Actionを一つの条件式内に指定する際に使用します。指定された順番ですべてのActionを実行します。   |  DO   |
+|  ALWAYS   |   Conditionがない場合に指定します。   |  -   |
+|  ELIF   |   複数のConditionを一つの条件式内に指定する際に使用します。必ずIFの後で使用します。2回以上利用可能です。   |  IF   |
+|  ELSE   |   一つ以上のConditionを用いた条件式内で、その条件に該当しない場合を指定する際に使用します。必ずIFかELIFの後で使用します。   |  IF   |
+
+
 
 ### インベント
 |  項目  |   概要   |  例  |
